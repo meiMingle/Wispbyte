@@ -2,7 +2,7 @@ name: GitHub Actions Keep Alive
 
 on:
   schedule:
-    # 每 3 天 03:17 UTC 触发一次（避开整点拥堵），提交活动记录防止 schedule 被 GitHub 自动停用
+    # 每 3 天 03:30 UTC 触发一次（避开整点拥堵），提交活动记录防止 schedule 被 GitHub 自动停用
     - cron: '30 3 */3 * *'
   workflow_dispatch:
 
